@@ -1,0 +1,6 @@
+inputName,address,city,state,zipCode,cardType,creditCardNumber,creditCardMonth,creditCardYear,nameOnCard
+John Doe,123 Test St,Anytown,CA,90210,visa,4111111111111111,11,2028,John Doe
+Jane Smith,456 Sample Ave,Othertown,NY,10001,mast,5500000000000004,06,2029,Jane Smith
+Maria Silva,789 Mock Rd,Sometown,TX,73301,amex,340000000000009,03,2027,Maria Silva
+Carlos Souza,321 Demo Blvd,Newcity,FL,33101,visa,4012888888881881,09,2028,Carlos Souza
+Ana Pereira,654 Test Lane,Oldtown,IL,60601,mast,5105105105105100,12,2030,Ana Pereira

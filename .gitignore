@@ -1,0 +1,21 @@
+# Resultados gerados em runtime
+reports/*/result.jtl
+reports/*/jmeter.log
+reports/*/html-report/
+reports/**/.gitkeep
+
+# JMeter
+*.jtl
+jmeter.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+
+# Backups
+*.bak
+*.tmp
